@@ -135,16 +135,8 @@ endmodule
 
 ## 📈 Expected Simulation Output
 
-```text
-time=0  | a=0 | b=0 | cin=0 | sum=0 | cout=0
-time=10 | a=0 | b=0 | cin=1 | sum=1 | cout=0
-time=20 | a=0 | b=1 | cin=0 | sum=1 | cout=0
-time=30 | a=0 | b=1 | cin=1 | sum=0 | cout=1
-time=40 | a=1 | b=0 | cin=0 | sum=1 | cout=0
-time=50 | a=1 | b=0 | cin=1 | sum=0 | cout=1
-time=60 | a=1 | b=1 | cin=0 | sum=0 | cout=1
-time=70 | a=1 | b=1 | cin=1 | sum=1 | cout=1
-```
+<img width="1837" height="322" alt="image" src="https://github.com/user-attachments/assets/a13220fb-b549-4eb3-b586-750581a4031f" />
+
 
 ## 📉 Waveform Analysis
 
